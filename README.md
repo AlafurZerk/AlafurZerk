@@ -14,7 +14,6 @@
   *Стек:* Python, Scala, Apache Airflow, PySpark, Spark Structured Streaming, Kafka (KRaft), PostgreSQL, FastAPI.  
   *Реализовано:* `pre-check` валидация входных данных, DQ-гейт перед обновлением витрины `merchant_risk_metrics`, идемпотентный синк (`ON CONFLICT DO NOTHING`) из стриминга в Postgres, REST API на Pydantic v2.
 
-*(Сюда добавь ещё 1–2 открытых репозитория в том же формате: ссылка → суть задачи → ключевые инженерные детали, например, скрипт аудита датасетов или асинхронного бота).*
 
 ---
 
