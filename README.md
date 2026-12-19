@@ -4,7 +4,7 @@
 
 * **Telegram:** [@Alafur](https://t.me)
 * **Почта:** [kapowew@yandex.ru](mailto:kapowew@yandex.ru)
-* **Локация:** Ставрополь (удалённо)
+* **Локация:** Ставрополь (офис / удалённо)
 
 ---
 
